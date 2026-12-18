@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T22:13:50+00:00",
+  "generated_at": "2026-12-18T05:35:28+00:00",
   "timezone": "Australia/Hobart",
   "recommended_refresh_seconds": 21600,
   "stale_after_seconds": 43200,
@@ -12,7 +12,7 @@
       "name": "Tasmania JackJumpers official schedule",
       "url": "https://www.jackjumpers.com.au/schedule",
       "coverage": "Games at recognised Hobart venues on the current club schedule. Away games and Launceston games excluded.",
-      "last_attempt_at": "2026-12-17T22:13:50+00:00",
+      "last_attempt_at": "2026-12-18T05:35:28+00:00",
       "last_success_at": "2026-10-28T22:40:52+00:00",
       "status": "error",
       "event_count": 0,
@@ -25,8 +25,8 @@
       "name": "North Melbourne 2026 AFLW fixture announcement",
       "url": "https://www.nmfc.com.au/news/2027559/aflw-fixture-roos-to-launch-flag-defence-with-marvel-stadium-double-header",
       "coverage": "Hobart games in this 2026 club article only. This is not a live AFL match status feed or coverage of all AFL clubs.",
-      "last_attempt_at": "2026-12-17T22:13:50+00:00",
-      "last_success_at": "2026-12-17T22:13:50+00:00",
+      "last_attempt_at": "2026-12-18T05:35:28+00:00",
+      "last_success_at": "2026-12-18T05:35:28+00:00",
       "status": "ok",
       "event_count": 1,
       "issues": []
@@ -36,7 +36,7 @@
       "name": "ANCOLD conference announcement",
       "url": "https://ancold.org.au/ancold-2026-conference-hobart-tasmania/",
       "coverage": "This conference's published announcement. No claim that every programme change appears here.",
-      "last_attempt_at": "2026-12-17T22:13:50+00:00",
+      "last_attempt_at": "2026-12-18T05:35:28+00:00",
       "last_success_at": "2026-11-16T06:44:52+00:00",
       "status": "error",
       "event_count": 0,
@@ -49,7 +49,7 @@
       "name": "National Economic Development Conference organiser",
       "url": "https://www.edaconference.com.au/",
       "coverage": "Main conference dates and venue. Optional tours and gala dinner times are not separately imported.",
-      "last_attempt_at": "2026-12-17T22:13:50+00:00",
+      "last_attempt_at": "2026-12-18T05:35:28+00:00",
       "last_success_at": "2026-10-15T21:30:19+00:00",
       "status": "error",
       "event_count": 0,
@@ -62,7 +62,7 @@
       "name": "Oral Health Association of Australia registration listing",
       "url": "https://oralhealthcongress.com.au/OralHealthCongress2025/iCore/Events/Event_display.aspx?EventKey=CON261015",
       "coverage": "This congress's published dates and venue.",
-      "last_attempt_at": "2026-12-17T22:13:50+00:00",
+      "last_attempt_at": "2026-12-18T05:35:28+00:00",
       "last_success_at": "2026-10-26T04:57:11+00:00",
       "status": "error",
       "event_count": 0,
@@ -75,19 +75,21 @@
       "name": "Hospital in the Home meeting organiser",
       "url": "https://hithsocietyconference.com.au/",
       "coverage": "Main meeting dates and venue. Session and dinner times are not imported.",
-      "last_attempt_at": "2026-12-17T22:13:50+00:00",
+      "last_attempt_at": "2026-12-18T05:35:28+00:00",
       "last_success_at": "2026-12-17T22:13:50+00:00",
-      "status": "ok",
-      "event_count": 1,
-      "issues": []
+      "status": "error",
+      "event_count": 0,
+      "issues": [
+        "SourceFormatError: Expected one event field; found 0"
+      ]
     },
     {
       "id": "ihhc-2026",
       "name": "Hospitality in Healthcare conference preview",
       "url": "https://www.hospitalityinhealthcaremag.org.au/49-conference-preview-2026",
       "coverage": "Dates and venue from the organiser's magazine preview. No claim that every programme change appears here.",
-      "last_attempt_at": "2026-12-17T22:13:50+00:00",
-      "last_success_at": "2026-12-17T22:13:50+00:00",
+      "last_attempt_at": "2026-12-18T05:35:28+00:00",
+      "last_success_at": "2026-12-18T05:35:28+00:00",
       "status": "ok",
       "event_count": 1,
       "issues": []
@@ -97,10 +99,10 @@
       "name": "Ticketmaster Discovery",
       "url": "https://www.ticketmaster.com.au/",
       "coverage": "Ticketmaster Discovery listings within 30 km of Hobart for the next 365 days, subject to API coverage. Venue locations are checked. Requires the TICKETMASTER_API_KEY repository secret. No attendance or pickup-demand estimate.",
-      "last_attempt_at": "2026-12-17T22:13:50+00:00",
+      "last_attempt_at": "2026-12-18T05:35:28+00:00",
       "last_success_at": "2026-11-29T20:40:17+00:00",
       "status": "needs_review",
-      "event_count": 131,
+      "event_count": 133,
       "issues": [
         "Future event ticketmaster:ZFwVzcymWZ17Fv7E is no longer listed; cancellation is not assumed"
       ]
@@ -110,19 +112,21 @@
       "name": "Conference Design public calendars",
       "url": "https://conferencedesign.com.au/",
       "coverage": "Dated Hobart conferences from public year calendars linked by the organiser. New years are discovered automatically.",
-      "last_attempt_at": "2026-12-17T22:13:50+00:00",
+      "last_attempt_at": "2026-12-18T05:35:28+00:00",
       "last_success_at": "2026-12-17T22:13:50+00:00",
-      "status": "ok",
+      "status": "error",
       "event_count": 0,
-      "issues": []
+      "issues": [
+        "Conference discovery failed: URLError"
+      ]
     },
     {
       "id": "leishman-conferences",
       "name": "Leishman Associates conference calendar",
       "url": "https://leishman-associates.com.au/future/",
       "coverage": "Dated Hobart entries in the organiser current and future conference calendar. New annual sections are discovered automatically.",
-      "last_attempt_at": "2026-12-17T22:13:50+00:00",
-      "last_success_at": "2026-12-17T22:13:50+00:00",
+      "last_attempt_at": "2026-12-18T05:35:28+00:00",
+      "last_success_at": "2026-12-18T05:35:28+00:00",
       "status": "ok",
       "event_count": 4,
       "issues": []
@@ -132,8 +136,8 @@
       "name": "AFL official fixtures",
       "url": "https://www.afl.com.au/fixture",
       "coverage": "Published AFL, AFLW, VFL and VFLW fixtures at Hobart venues. New seasons are discovered from the public AFL feed.",
-      "last_attempt_at": "2026-12-17T22:13:50+00:00",
-      "last_success_at": "2026-12-17T22:13:50+00:00",
+      "last_attempt_at": "2026-12-18T05:35:28+00:00",
+      "last_success_at": "2026-12-18T05:35:28+00:00",
       "status": "ok",
       "event_count": 1,
       "issues": []
@@ -158,9 +162,9 @@
       "status_evidence": null,
       "expected_attendance": null,
       "organiser_url": "https://hithsocietyconference.com.au/",
-      "verification": "checked",
+      "verification": "source_unavailable",
       "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T21:41:25+00:00",
       "attendance_details": [
         {
@@ -199,7 +203,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-11-18T07:40:39+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -237,7 +241,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-11-19T07:37:11+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -275,7 +279,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-11-19T07:37:11+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -300,7 +304,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-11-19T07:37:11+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -325,7 +329,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-11-20T07:28:23+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -350,7 +354,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-11-20T07:28:23+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -387,7 +391,7 @@
       "organiser_url": null,
       "verification": "source_unavailable",
       "last_seen_at": "2026-10-28T22:40:52+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T21:41:25+00:00",
       "attendance_details": [
         {
@@ -425,7 +429,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-11-24T10:03:28+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -463,7 +467,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-11-26T08:34:11+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-30T12:45:02+00:00",
       "attendance_details": [
         {
@@ -501,7 +505,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-11-27T08:46:06+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -539,7 +543,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-11-28T08:00:05+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -577,7 +581,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-11-29T07:40:03+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -602,7 +606,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-11-29T07:40:03+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -640,7 +644,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-01T02:31:13+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-10-07T13:34:42+00:00",
       "attendance_details": []
     },
@@ -665,7 +669,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-03T07:46:00+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -690,7 +694,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-04T08:01:37+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-10-28T13:09:34+00:00",
       "attendance_details": []
     },
@@ -715,7 +719,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-05T07:59:33+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -740,7 +744,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-06T07:46:47+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-10-15T04:50:26+00:00",
       "attendance_details": []
     },
@@ -765,7 +769,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-06T07:46:47+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-13T06:55:04+00:00",
       "attendance_details": []
     },
@@ -790,7 +794,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-09T11:39:51+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -828,7 +832,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-10T03:18:35+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -853,7 +857,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-10T23:03:28+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -878,7 +882,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-10T23:03:28+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-10-15T04:50:26+00:00",
       "attendance_details": []
     },
@@ -903,7 +907,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-12T09:44:30+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -928,7 +932,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-12T09:44:30+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-30T12:45:02+00:00",
       "attendance_details": [
         {
@@ -966,7 +970,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-15T14:07:58+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -1004,7 +1008,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-16T08:41:15+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -1042,7 +1046,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-16T08:41:15+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-30T08:39:55+00:00",
       "attendance_details": []
     },
@@ -1066,8 +1070,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1091,8 +1095,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1116,8 +1120,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1141,8 +1145,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1166,8 +1170,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1191,8 +1195,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1216,8 +1220,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1241,8 +1245,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1266,8 +1270,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1291,8 +1295,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1316,8 +1320,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1341,8 +1345,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1366,8 +1370,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1391,8 +1395,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1416,7 +1420,7 @@
       "organiser_url": null,
       "verification": "source_unavailable",
       "last_seen_at": "2026-10-28T22:40:52+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T21:41:25+00:00",
       "attendance_details": [
         {
@@ -1453,8 +1457,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1478,8 +1482,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1503,8 +1507,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1528,8 +1532,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1553,8 +1557,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1578,8 +1582,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1603,8 +1607,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1628,8 +1632,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1653,8 +1657,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1678,8 +1682,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1703,8 +1707,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1728,8 +1732,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1753,7 +1757,7 @@
       "organiser_url": null,
       "verification": "source_unavailable",
       "last_seen_at": "2026-10-28T22:40:52+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T21:41:25+00:00",
       "attendance_details": [
         {
@@ -1790,7 +1794,7 @@
       "organiser_url": null,
       "verification": "source_unavailable",
       "last_seen_at": "2026-10-28T22:40:52+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T21:41:25+00:00",
       "attendance_details": [
         {
@@ -1827,8 +1831,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-02T02:58:35+00:00",
       "attendance_details": []
     },
@@ -1852,8 +1856,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1877,8 +1881,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1902,8 +1906,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1927,8 +1931,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1952,8 +1956,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-29T13:03:12+00:00",
       "attendance_details": []
     },
@@ -1977,8 +1981,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -2002,8 +2006,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -2027,8 +2031,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -2065,8 +2069,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -2091,7 +2095,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-11-29T20:40:17+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-10-15T04:50:26+00:00",
       "attendance_details": []
     },
@@ -2115,7 +2119,7 @@
       "organiser_url": null,
       "verification": "source_unavailable",
       "last_seen_at": "2026-10-28T22:40:52+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T21:41:25+00:00",
       "attendance_details": [
         {
@@ -2152,8 +2156,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -2177,8 +2181,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -2215,8 +2219,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -2240,8 +2244,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -2265,8 +2269,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -2290,7 +2294,7 @@
       "organiser_url": null,
       "verification": "source_unavailable",
       "last_seen_at": "2026-10-28T22:40:52+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T21:41:25+00:00",
       "attendance_details": [
         {
@@ -2327,8 +2331,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-10-08T06:15:51+00:00",
       "attendance_details": []
     },
@@ -2352,8 +2356,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -2377,8 +2381,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -2402,8 +2406,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -2427,8 +2431,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-02T02:58:35+00:00",
       "attendance_details": []
     },
@@ -2452,8 +2456,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -2477,8 +2481,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-17T08:04:50+00:00",
       "attendance_details": [
         {
@@ -2515,7 +2519,7 @@
       "organiser_url": null,
       "verification": "source_unavailable",
       "last_seen_at": "2026-10-28T22:40:52+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T21:41:25+00:00",
       "attendance_details": [
         {
@@ -2552,8 +2556,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-30T08:39:55+00:00",
       "attendance_details": []
     },
@@ -2577,7 +2581,7 @@
       "organiser_url": null,
       "verification": "source_unavailable",
       "last_seen_at": "2026-10-28T22:40:52+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T21:41:25+00:00",
       "attendance_details": [
         {
@@ -2614,8 +2618,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-10-22T05:00:01+00:00",
       "attendance_details": []
     },
@@ -2639,8 +2643,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -2664,8 +2668,8 @@
       "ticketmaster_status": "rescheduled",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -2702,8 +2706,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -2727,8 +2731,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-25T11:57:50+00:00",
       "attendance_details": []
     },
@@ -2752,7 +2756,7 @@
       "organiser_url": null,
       "verification": "source_unavailable",
       "last_seen_at": "2026-10-28T22:40:52+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T21:41:25+00:00",
       "attendance_details": [
         {
@@ -2789,8 +2793,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-10T23:03:28+00:00",
       "attendance_details": []
     },
@@ -2814,8 +2818,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-04T08:01:37+00:00",
       "attendance_details": []
     },
@@ -2839,8 +2843,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -2877,8 +2881,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-10-15T04:50:26+00:00",
       "attendance_details": []
     },
@@ -2902,8 +2906,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -2940,8 +2944,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -2957,6 +2961,31 @@
           "update_method": "reviewed_reference"
         }
       ]
+    },
+    {
+      "id": "ticketmaster:ZFwVzcymWZ17Fdq0",
+      "source_id": "ticketmaster",
+      "source_name": "Ticketmaster Discovery",
+      "source_url": "https://www.moshtix.com.au/v2/event/felicity-ward-i-wish-i-could-come-out-of-my-shell/203764",
+      "category": "Comedy",
+      "title": "Felicity Ward—I Wish I Could Come Out of My Shell",
+      "venue": "Altar Bar",
+      "city": "Hobart",
+      "locality": "Hobart",
+      "timezone": "Australia/Hobart",
+      "start_date": "2027-02-18",
+      "end_date": "2027-02-18",
+      "start_at": "2027-02-18T19:00:00+11:00",
+      "end_at": "2027-02-18T22:30:00+11:00",
+      "status": "listed",
+      "status_evidence": "Ticketmaster dates.status.code=onsale",
+      "ticketmaster_status": "onsale",
+      "expected_attendance": null,
+      "verification": "checked",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
+      "first_seen_at": "2026-12-18T05:35:28+00:00",
+      "attendance_details": []
     },
     {
       "id": "ticketmaster:ZFwVzcymWZ17FeFy",
@@ -2978,8 +3007,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-13T06:55:04+00:00",
       "attendance_details": []
     },
@@ -3003,8 +3032,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -3028,8 +3057,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -3066,8 +3095,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-04T08:01:37+00:00",
       "attendance_details": []
     },
@@ -3091,8 +3120,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-02T02:58:35+00:00",
       "attendance_details": []
     },
@@ -3116,8 +3145,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-10T23:03:28+00:00",
       "attendance_details": [
         {
@@ -3154,8 +3183,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-04T08:01:37+00:00",
       "attendance_details": []
     },
@@ -3179,8 +3208,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-10-15T04:50:26+00:00",
       "attendance_details": []
     },
@@ -3204,8 +3233,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-11T06:41:34+00:00",
       "attendance_details": []
     },
@@ -3229,8 +3258,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -3267,8 +3296,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-30T08:39:55+00:00",
       "attendance_details": [
         {
@@ -3305,8 +3334,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -3343,8 +3372,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-10-28T13:09:34+00:00",
       "attendance_details": []
     },
@@ -3368,8 +3397,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-06T19:30:08+00:00",
       "attendance_details": [
         {
@@ -3406,8 +3435,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -3431,8 +3460,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-02T02:58:35+00:00",
       "attendance_details": []
     },
@@ -3456,8 +3485,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-10T03:18:35+00:00",
       "attendance_details": []
     },
@@ -3481,8 +3510,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-30T08:39:55+00:00",
       "attendance_details": []
     },
@@ -3506,8 +3535,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -3544,8 +3573,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-25T11:57:50+00:00",
       "attendance_details": []
     },
@@ -3569,8 +3598,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -3594,8 +3623,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-10-09T06:18:56+00:00",
       "attendance_details": [
         {
@@ -3632,8 +3661,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -3657,8 +3686,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-13T06:55:04+00:00",
       "attendance_details": [
         {
@@ -3695,8 +3724,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-10-27T22:22:38+00:00",
       "attendance_details": []
     },
@@ -3720,8 +3749,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-10-15T04:50:26+00:00",
       "attendance_details": []
     },
@@ -3745,8 +3774,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-10-21T12:00:25+00:00",
       "attendance_details": []
     },
@@ -3770,8 +3799,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -3808,8 +3837,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -3833,9 +3862,47 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-08T02:15:51+00:00",
+      "attendance_details": [
+        {
+          "id": "odeon-capacity",
+          "kind": "venue_capacity",
+          "text": "841 fully seated, or 1,350 standing and seated",
+          "note": "Venue layouts. This event's layout and attendance have not been confirmed.",
+          "source_name": "Odeon official venue page",
+          "source_url": "https://odeontheatre.com.au/venue",
+          "checked_at": "2026-09-23T23:16:21+00:00",
+          "review_after": "2026-12-22T23:16:21+00:00",
+          "verification": "checked",
+          "update_method": "reviewed_reference"
+        }
+      ]
+    },
+    {
+      "id": "ticketmaster:1AKZkpkGkd1YTeN",
+      "source_id": "ticketmaster",
+      "source_name": "Ticketmaster Discovery",
+      "source_url": "https://www.ticketmaster.com.au/hannah-gadsby-meat-tray-hobart-08-04-2027/event/13006586CAC3F0A3",
+      "category": "Comedy",
+      "title": "Hannah Gadsby - Meat Tray",
+      "venue": "Odeon Theatre",
+      "city": "Hobart",
+      "locality": "Hobart",
+      "timezone": "Australia/Hobart",
+      "start_date": "2027-04-08",
+      "end_date": "2027-04-08",
+      "start_at": "2027-04-08T19:45:00+10:00",
+      "end_at": null,
+      "status": "listed",
+      "status_evidence": "Ticketmaster dates.status.code=onsale",
+      "ticketmaster_status": "onsale",
+      "expected_attendance": null,
+      "verification": "checked",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
+      "first_seen_at": "2026-12-18T05:35:28+00:00",
       "attendance_details": [
         {
           "id": "odeon-capacity",
@@ -3871,8 +3938,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-10-26T04:57:11+00:00",
       "attendance_details": []
     },
@@ -3896,8 +3963,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-05T06:58:32+00:00",
       "attendance_details": []
     },
@@ -3921,8 +3988,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-13T06:55:04+00:00",
       "attendance_details": []
     },
@@ -3946,8 +4013,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-04T08:01:37+00:00",
       "attendance_details": [
         {
@@ -3984,8 +4051,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-12T07:22:11+00:00",
       "attendance_details": []
     },
@@ -4009,8 +4076,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -4047,8 +4114,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -4085,8 +4152,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-04T08:01:37+00:00",
       "attendance_details": []
     },
@@ -4110,8 +4177,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-16T06:44:52+00:00",
       "attendance_details": []
     },
@@ -4135,8 +4202,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-10T03:18:35+00:00",
       "attendance_details": [
         {
@@ -4173,8 +4240,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-10T03:18:35+00:00",
       "attendance_details": [
         {
@@ -4211,8 +4278,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-13T06:55:04+00:00",
       "attendance_details": []
     },
@@ -4236,8 +4303,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-09T11:39:51+00:00",
       "attendance_details": [
         {
@@ -4274,8 +4341,8 @@
       "ticketmaster_status": "cancelled",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-20T07:28:23+00:00",
       "attendance_details": [
         {
@@ -4312,8 +4379,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -4337,8 +4404,8 @@
       "afl_match_id": 9144,
       "discovered": true,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-10-29T05:57:34+00:00",
       "attendance_details": []
     },
@@ -4362,8 +4429,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-10T23:03:28+00:00",
       "attendance_details": [
         {
@@ -4400,8 +4467,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-10-27T22:22:38+00:00",
       "attendance_details": []
     },
@@ -4425,8 +4492,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-06T19:30:08+00:00",
       "attendance_details": []
     },
@@ -4450,8 +4517,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-24T00:00:27+00:00",
       "attendance_details": []
     },
@@ -4475,8 +4542,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-08T02:15:51+00:00",
       "attendance_details": []
     },
@@ -4517,8 +4584,8 @@
         }
       },
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-16T08:41:15+00:00",
       "attendance_details": [],
       "attendance_checked": true
@@ -4543,8 +4610,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-08T02:15:51+00:00",
       "attendance_details": [
         {
@@ -4581,8 +4648,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-24T00:00:27+00:00",
       "attendance_details": []
     },
@@ -4606,8 +4673,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-10T23:03:28+00:00",
       "attendance_details": []
     },
@@ -4631,8 +4698,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-10-19T04:51:37+00:00",
       "attendance_details": []
     },
@@ -4673,8 +4740,8 @@
         }
       },
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-16T08:41:15+00:00",
       "attendance_details": [],
       "attendance_checked": true
@@ -4699,8 +4766,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-06T06:57:53+00:00",
       "attendance_details": []
     },
@@ -4724,8 +4791,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-10T23:03:28+00:00",
       "attendance_details": []
     },
@@ -4749,8 +4816,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-07T08:30:53+00:00",
       "attendance_details": [
         {
@@ -4787,8 +4854,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-04T06:38:51+00:00",
       "attendance_details": [
         {
@@ -4825,8 +4892,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-04T06:38:51+00:00",
       "attendance_details": [
         {
@@ -4863,8 +4930,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-14T14:27:29+00:00",
       "attendance_details": []
     },
@@ -4888,8 +4955,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-10T23:03:28+00:00",
       "attendance_details": []
     },
@@ -4913,8 +4980,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-13T06:55:04+00:00",
       "attendance_details": []
     },
@@ -4938,8 +5005,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-08T06:16:20+00:00",
       "attendance_details": [
         {
@@ -4976,8 +5043,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-13T06:55:04+00:00",
       "attendance_details": []
     },
@@ -5001,8 +5068,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-14T14:27:29+00:00",
       "attendance_details": []
     },
@@ -5026,8 +5093,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-29T20:40:17+00:00",
       "attendance_details": []
     },
@@ -5051,8 +5118,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-02T06:22:34+00:00",
       "attendance_details": [
         {
@@ -5106,8 +5173,8 @@
         }
       },
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-16T08:41:15+00:00",
       "attendance_details": [],
       "attendance_checked": true
@@ -5132,8 +5199,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-10-15T04:50:26+00:00",
       "attendance_details": [
         {
@@ -5170,8 +5237,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-30T08:39:55+00:00",
       "attendance_details": [
         {
@@ -5208,8 +5275,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-12T20:04:20+00:00",
       "attendance_details": []
     },
@@ -5233,8 +5300,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-11-13T19:50:33+00:00",
       "attendance_details": []
     },
@@ -5260,37 +5327,13 @@
       "organiser_url": "https://itec.org.au/",
       "discovery_url": "https://leishman-associates.com.au/future/",
       "verification": "checked",
-      "last_seen_at": "2026-12-17T22:13:50+00:00",
-      "last_checked_at": "2026-12-17T22:13:50+00:00",
+      "last_seen_at": "2026-12-18T05:35:28+00:00",
+      "last_checked_at": "2026-12-18T05:35:28+00:00",
       "first_seen_at": "2026-12-16T08:41:15+00:00",
       "attendance_details": []
     }
   ],
   "changes": [
-    {
-      "at": "2026-11-27T21:26:22+00:00",
-      "event_id": "north-melbourne-aflw-2026:round-11",
-      "kind": "added",
-      "fields": {}
-    },
-    {
-      "at": "2026-11-27T21:26:22+00:00",
-      "event_id": "ihhc-2026:conference",
-      "kind": "added",
-      "fields": {}
-    },
-    {
-      "at": "2026-11-28T08:00:05+00:00",
-      "event_id": "north-melbourne-aflw-2026:round-11",
-      "kind": "added",
-      "fields": {}
-    },
-    {
-      "at": "2026-11-28T08:00:05+00:00",
-      "event_id": "ihhc-2026:conference",
-      "kind": "added",
-      "fields": {}
-    },
     {
       "at": "2026-11-28T20:16:37+00:00",
       "event_id": "north-melbourne-aflw-2026:round-11",
@@ -5876,6 +5919,30 @@
       "event_id": "ihhc-2026:conference",
       "kind": "added",
       "fields": {}
+    },
+    {
+      "at": "2026-12-18T05:35:28+00:00",
+      "event_id": "north-melbourne-aflw-2026:round-11",
+      "kind": "added",
+      "fields": {}
+    },
+    {
+      "at": "2026-12-18T05:35:28+00:00",
+      "event_id": "ihhc-2026:conference",
+      "kind": "added",
+      "fields": {}
+    },
+    {
+      "at": "2026-12-18T05:35:28+00:00",
+      "event_id": "ticketmaster:ZFwVzcymWZ17Fdq0",
+      "kind": "added",
+      "fields": {}
+    },
+    {
+      "at": "2026-12-18T05:35:28+00:00",
+      "event_id": "ticketmaster:1AKZkpkGkd1YTeN",
+      "kind": "added",
+      "fields": {}
     }
   ],
   "attendance_sources": [
@@ -5883,20 +5950,24 @@
       "id": "attendance-hith-2026-organiser",
       "name": "Hospital in the Home Annual Scientific Meeting 2026 organiser",
       "url": "https://hithsocietyconference.com.au/",
-      "status": "ok",
-      "issues": [],
+      "status": "error",
+      "issues": [
+        "Event dates or venue need verification before updating attendance"
+      ],
       "event_count": 0,
-      "last_attempt_at": "2026-12-17T22:13:50+00:00",
+      "last_attempt_at": "2026-12-18T05:35:28+00:00",
       "last_success_at": "2026-12-17T22:13:50+00:00"
     },
     {
       "id": "attendance-hith-2026-sponsorship",
       "name": "Hospital in the Home Annual Scientific Meeting 2026 sponsorship",
       "url": "https://hithsocietyconference.com.au/sponsorship-exhibition2/",
-      "status": "ok",
-      "issues": [],
+      "status": "error",
+      "issues": [
+        "Event dates or venue need verification before updating attendance"
+      ],
       "event_count": 0,
-      "last_attempt_at": "2026-12-17T22:13:50+00:00",
+      "last_attempt_at": "2026-12-18T05:35:28+00:00",
       "last_success_at": "2026-12-17T22:13:50+00:00"
     },
     {
@@ -5906,8 +5977,8 @@
       "status": "ok",
       "issues": [],
       "event_count": 0,
-      "last_attempt_at": "2026-12-17T22:13:50+00:00",
-      "last_success_at": "2026-12-17T22:13:50+00:00"
+      "last_attempt_at": "2026-12-18T05:35:28+00:00",
+      "last_success_at": "2026-12-18T05:35:28+00:00"
     },
     {
       "id": "attendance-auto-leishman-conferences:064ed6ed69b46ddada13",
@@ -5916,8 +5987,8 @@
       "status": "ok",
       "issues": [],
       "event_count": 0,
-      "last_attempt_at": "2026-12-17T22:13:50+00:00",
-      "last_success_at": "2026-12-17T22:13:50+00:00"
+      "last_attempt_at": "2026-12-18T05:35:28+00:00",
+      "last_success_at": "2026-12-18T05:35:28+00:00"
     },
     {
       "id": "attendance-auto-leishman-conferences:cef0de6367c71fa368e5",
@@ -5926,8 +5997,8 @@
       "status": "ok",
       "issues": [],
       "event_count": 0,
-      "last_attempt_at": "2026-12-17T22:13:50+00:00",
-      "last_success_at": "2026-12-17T22:13:50+00:00"
+      "last_attempt_at": "2026-12-18T05:35:28+00:00",
+      "last_success_at": "2026-12-18T05:35:28+00:00"
     }
   ]
 }
