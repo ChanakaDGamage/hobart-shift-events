@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T20:00:19+00:00",
+  "generated_at": "2027-01-02T06:43:11+00:00",
   "timezone": "Australia/Hobart",
   "recommended_refresh_seconds": 21600,
   "stale_after_seconds": 43200,
@@ -12,7 +12,7 @@
       "name": "Tasmania JackJumpers official schedule",
       "url": "https://www.jackjumpers.com.au/schedule",
       "coverage": "Games at recognised Hobart venues on the current club schedule. Away games and Launceston games excluded.",
-      "last_attempt_at": "2027-01-01T20:00:19+00:00",
+      "last_attempt_at": "2027-01-02T06:43:11+00:00",
       "last_success_at": "2026-10-28T22:40:52+00:00",
       "status": "error",
       "event_count": 0,
@@ -25,8 +25,8 @@
       "name": "North Melbourne 2026 AFLW fixture announcement",
       "url": "https://www.nmfc.com.au/news/2027559/aflw-fixture-roos-to-launch-flag-defence-with-marvel-stadium-double-header",
       "coverage": "Hobart games in this 2026 club article only. This is not a live AFL match status feed or coverage of all AFL clubs.",
-      "last_attempt_at": "2027-01-01T20:00:19+00:00",
-      "last_success_at": "2027-01-01T20:00:19+00:00",
+      "last_attempt_at": "2027-01-02T06:43:11+00:00",
+      "last_success_at": "2027-01-02T06:43:11+00:00",
       "status": "ok",
       "event_count": 1,
       "issues": []
@@ -36,7 +36,7 @@
       "name": "ANCOLD conference announcement",
       "url": "https://ancold.org.au/ancold-2026-conference-hobart-tasmania/",
       "coverage": "This conference's published announcement. No claim that every programme change appears here.",
-      "last_attempt_at": "2027-01-01T20:00:19+00:00",
+      "last_attempt_at": "2027-01-02T06:43:11+00:00",
       "last_success_at": "2026-11-16T06:44:52+00:00",
       "status": "error",
       "event_count": 0,
@@ -49,7 +49,7 @@
       "name": "National Economic Development Conference organiser",
       "url": "https://www.edaconference.com.au/",
       "coverage": "Main conference dates and venue. Optional tours and gala dinner times are not separately imported.",
-      "last_attempt_at": "2027-01-01T20:00:19+00:00",
+      "last_attempt_at": "2027-01-02T06:43:11+00:00",
       "last_success_at": "2026-10-15T21:30:19+00:00",
       "status": "error",
       "event_count": 0,
@@ -62,7 +62,7 @@
       "name": "Oral Health Association of Australia registration listing",
       "url": "https://oralhealthcongress.com.au/OralHealthCongress2025/iCore/Events/Event_display.aspx?EventKey=CON261015",
       "coverage": "This congress's published dates and venue.",
-      "last_attempt_at": "2027-01-01T20:00:19+00:00",
+      "last_attempt_at": "2027-01-02T06:43:11+00:00",
       "last_success_at": "2026-10-26T04:57:11+00:00",
       "status": "error",
       "event_count": 0,
@@ -75,21 +75,19 @@
       "name": "Hospital in the Home meeting organiser",
       "url": "https://hithsocietyconference.com.au/",
       "coverage": "Main meeting dates and venue. Session and dinner times are not imported.",
-      "last_attempt_at": "2027-01-01T20:00:19+00:00",
-      "last_success_at": "2027-01-01T07:12:01+00:00",
-      "status": "error",
-      "event_count": 0,
-      "issues": [
-        "SourceFormatError: Expected one event field; found 0"
-      ]
+      "last_attempt_at": "2027-01-02T06:43:11+00:00",
+      "last_success_at": "2027-01-02T06:43:11+00:00",
+      "status": "ok",
+      "event_count": 1,
+      "issues": []
     },
     {
       "id": "ihhc-2026",
       "name": "Hospitality in Healthcare conference preview",
       "url": "https://www.hospitalityinhealthcaremag.org.au/49-conference-preview-2026",
       "coverage": "Dates and venue from the organiser's magazine preview. No claim that every programme change appears here.",
-      "last_attempt_at": "2027-01-01T20:00:19+00:00",
-      "last_success_at": "2027-01-01T20:00:19+00:00",
+      "last_attempt_at": "2027-01-02T06:43:11+00:00",
+      "last_success_at": "2027-01-02T06:43:11+00:00",
       "status": "ok",
       "event_count": 1,
       "issues": []
@@ -99,7 +97,7 @@
       "name": "Ticketmaster Discovery",
       "url": "https://www.ticketmaster.com.au/",
       "coverage": "Ticketmaster Discovery listings within 30 km of Hobart for the next 365 days, subject to API coverage. Venue locations are checked. Requires the TICKETMASTER_API_KEY repository secret. No attendance or pickup-demand estimate.",
-      "last_attempt_at": "2027-01-01T20:00:19+00:00",
+      "last_attempt_at": "2027-01-02T06:43:11+00:00",
       "last_success_at": "2026-11-29T20:40:17+00:00",
       "status": "needs_review",
       "event_count": 108,
@@ -112,8 +110,8 @@
       "name": "Conference Design public calendars",
       "url": "https://conferencedesign.com.au/",
       "coverage": "Dated Hobart conferences from public year calendars linked by the organiser. New years are discovered automatically.",
-      "last_attempt_at": "2027-01-01T20:00:19+00:00",
-      "last_success_at": "2027-01-01T20:00:19+00:00",
+      "last_attempt_at": "2027-01-02T06:43:11+00:00",
+      "last_success_at": "2027-01-02T06:43:11+00:00",
       "status": "ok",
       "event_count": 0,
       "issues": []
@@ -123,8 +121,8 @@
       "name": "Leishman Associates conference calendar",
       "url": "https://leishman-associates.com.au/future/",
       "coverage": "Dated Hobart entries in the organiser current and future conference calendar. New annual sections are discovered automatically.",
-      "last_attempt_at": "2027-01-01T20:00:19+00:00",
-      "last_success_at": "2027-01-01T20:00:19+00:00",
+      "last_attempt_at": "2027-01-02T06:43:11+00:00",
+      "last_success_at": "2027-01-02T06:43:11+00:00",
       "status": "ok",
       "event_count": 4,
       "issues": []
@@ -134,8 +132,8 @@
       "name": "AFL official fixtures",
       "url": "https://www.afl.com.au/fixture",
       "coverage": "Published AFL, AFLW, VFL and VFLW fixtures at Hobart venues. New seasons are discovered from the public AFL feed.",
-      "last_attempt_at": "2027-01-01T20:00:19+00:00",
-      "last_success_at": "2027-01-01T20:00:19+00:00",
+      "last_attempt_at": "2027-01-02T06:43:11+00:00",
+      "last_success_at": "2027-01-02T06:43:11+00:00",
       "status": "ok",
       "event_count": 1,
       "issues": []
@@ -163,7 +161,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-03T07:46:00+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -188,7 +186,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-04T08:01:37+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-10-28T13:09:34+00:00",
       "attendance_details": []
     },
@@ -213,7 +211,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-05T07:59:33+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -238,7 +236,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-06T07:46:47+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-10-15T04:50:26+00:00",
       "attendance_details": []
     },
@@ -263,7 +261,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-06T07:46:47+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-13T06:55:04+00:00",
       "attendance_details": []
     },
@@ -288,7 +286,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-09T11:39:51+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -326,7 +324,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-10T03:18:35+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -351,7 +349,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-10T23:03:28+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -376,7 +374,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-10T23:03:28+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-10-15T04:50:26+00:00",
       "attendance_details": []
     },
@@ -401,7 +399,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-12T09:44:30+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -426,7 +424,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-12T09:44:30+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-30T12:45:02+00:00",
       "attendance_details": [
         {
@@ -464,7 +462,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-15T14:07:58+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -502,7 +500,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-16T08:41:15+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -540,7 +538,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-16T08:41:15+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-30T08:39:55+00:00",
       "attendance_details": []
     },
@@ -565,7 +563,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-18T12:58:37+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -590,7 +588,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-19T12:28:42+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -615,7 +613,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-19T12:28:42+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -640,7 +638,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-19T12:28:42+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -665,7 +663,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-19T12:28:42+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -690,7 +688,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-20T12:34:53+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -715,7 +713,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-20T12:34:53+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -740,7 +738,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-20T12:34:53+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -765,7 +763,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-20T12:34:53+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -790,7 +788,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-20T12:34:53+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -815,7 +813,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-21T05:52:35+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -840,7 +838,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-21T05:52:35+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -865,7 +863,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-21T05:52:35+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -890,7 +888,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-21T05:52:35+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -914,7 +912,7 @@
       "organiser_url": null,
       "verification": "source_unavailable",
       "last_seen_at": "2026-10-28T22:40:52+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T21:41:25+00:00",
       "attendance_details": [
         {
@@ -952,7 +950,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-22T00:46:28+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -977,7 +975,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-22T00:46:28+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1002,7 +1000,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-22T00:46:28+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1027,7 +1025,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-22T00:46:28+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1052,7 +1050,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-23T06:13:50+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1077,7 +1075,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-23T06:13:50+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1102,7 +1100,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-23T06:13:50+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1127,7 +1125,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-23T06:13:50+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1152,7 +1150,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-24T06:20:51+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1177,7 +1175,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-24T06:20:51+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1202,7 +1200,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-24T06:20:51+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1227,7 +1225,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-12-24T06:20:51+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-27T08:46:06+00:00",
       "attendance_details": []
     },
@@ -1251,7 +1249,7 @@
       "organiser_url": null,
       "verification": "source_unavailable",
       "last_seen_at": "2026-10-28T22:40:52+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T21:41:25+00:00",
       "attendance_details": [
         {
@@ -1288,7 +1286,7 @@
       "organiser_url": null,
       "verification": "source_unavailable",
       "last_seen_at": "2026-10-28T22:40:52+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T21:41:25+00:00",
       "attendance_details": [
         {
@@ -1325,8 +1323,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-02T02:58:35+00:00",
       "attendance_details": []
     },
@@ -1350,8 +1348,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1375,8 +1373,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1400,8 +1398,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1425,8 +1423,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1450,8 +1448,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-29T13:03:12+00:00",
       "attendance_details": []
     },
@@ -1475,8 +1473,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1500,8 +1498,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1525,8 +1523,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -1563,8 +1561,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1589,7 +1587,7 @@
       "expected_attendance": null,
       "verification": "not_in_latest_listing",
       "last_seen_at": "2026-11-29T20:40:17+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-10-15T04:50:26+00:00",
       "attendance_details": []
     },
@@ -1613,7 +1611,7 @@
       "organiser_url": null,
       "verification": "source_unavailable",
       "last_seen_at": "2026-10-28T22:40:52+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T21:41:25+00:00",
       "attendance_details": [
         {
@@ -1650,8 +1648,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1675,8 +1673,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -1713,8 +1711,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1738,8 +1736,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1763,8 +1761,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1788,7 +1786,7 @@
       "organiser_url": null,
       "verification": "source_unavailable",
       "last_seen_at": "2026-10-28T22:40:52+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T21:41:25+00:00",
       "attendance_details": [
         {
@@ -1825,8 +1823,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-10-08T06:15:51+00:00",
       "attendance_details": []
     },
@@ -1850,8 +1848,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1875,8 +1873,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1900,8 +1898,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1925,8 +1923,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-02T02:58:35+00:00",
       "attendance_details": []
     },
@@ -1950,8 +1948,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -1975,8 +1973,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-17T08:04:50+00:00",
       "attendance_details": [
         {
@@ -2013,7 +2011,7 @@
       "organiser_url": null,
       "verification": "source_unavailable",
       "last_seen_at": "2026-10-28T22:40:52+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T21:41:25+00:00",
       "attendance_details": [
         {
@@ -2050,8 +2048,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-30T08:39:55+00:00",
       "attendance_details": []
     },
@@ -2075,7 +2073,7 @@
       "organiser_url": null,
       "verification": "source_unavailable",
       "last_seen_at": "2026-10-28T22:40:52+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T21:41:25+00:00",
       "attendance_details": [
         {
@@ -2112,8 +2110,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-10-22T05:00:01+00:00",
       "attendance_details": []
     },
@@ -2137,8 +2135,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -2162,8 +2160,8 @@
       "ticketmaster_status": "rescheduled",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -2200,8 +2198,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -2225,8 +2223,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-25T11:57:50+00:00",
       "attendance_details": []
     },
@@ -2250,7 +2248,7 @@
       "organiser_url": null,
       "verification": "source_unavailable",
       "last_seen_at": "2026-10-28T22:40:52+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T21:41:25+00:00",
       "attendance_details": [
         {
@@ -2287,8 +2285,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-10T23:03:28+00:00",
       "attendance_details": []
     },
@@ -2312,8 +2310,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-04T08:01:37+00:00",
       "attendance_details": []
     },
@@ -2337,8 +2335,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -2375,8 +2373,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-10-15T04:50:26+00:00",
       "attendance_details": []
     },
@@ -2400,8 +2398,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -2438,8 +2436,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -2476,8 +2474,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-18T05:35:28+00:00",
       "attendance_details": []
     },
@@ -2501,8 +2499,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-13T06:55:04+00:00",
       "attendance_details": []
     },
@@ -2526,8 +2524,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -2551,8 +2549,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -2589,8 +2587,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-04T08:01:37+00:00",
       "attendance_details": []
     },
@@ -2614,8 +2612,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-02T02:58:35+00:00",
       "attendance_details": []
     },
@@ -2639,8 +2637,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-10T23:03:28+00:00",
       "attendance_details": [
         {
@@ -2677,8 +2675,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-04T08:01:37+00:00",
       "attendance_details": []
     },
@@ -2702,8 +2700,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-10-15T04:50:26+00:00",
       "attendance_details": []
     },
@@ -2727,8 +2725,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-11T06:41:34+00:00",
       "attendance_details": []
     },
@@ -2752,8 +2750,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -2790,8 +2788,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-30T08:39:55+00:00",
       "attendance_details": [
         {
@@ -2828,8 +2826,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -2866,8 +2864,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-10-28T13:09:34+00:00",
       "attendance_details": []
     },
@@ -2891,8 +2889,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-06T19:30:08+00:00",
       "attendance_details": [
         {
@@ -2929,8 +2927,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -2954,8 +2952,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-02T02:58:35+00:00",
       "attendance_details": []
     },
@@ -2979,8 +2977,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-10T03:18:35+00:00",
       "attendance_details": []
     },
@@ -3004,8 +3002,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-30T08:39:55+00:00",
       "attendance_details": []
     },
@@ -3029,8 +3027,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -3067,8 +3065,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-25T11:57:50+00:00",
       "attendance_details": []
     },
@@ -3092,8 +3090,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -3117,8 +3115,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-10-09T06:18:56+00:00",
       "attendance_details": [
         {
@@ -3155,8 +3153,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -3180,8 +3178,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-13T06:55:04+00:00",
       "attendance_details": [
         {
@@ -3218,8 +3216,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-10-27T22:22:38+00:00",
       "attendance_details": []
     },
@@ -3243,8 +3241,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-10-15T04:50:26+00:00",
       "attendance_details": []
     },
@@ -3268,8 +3266,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-10-21T12:00:25+00:00",
       "attendance_details": []
     },
@@ -3293,8 +3291,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -3331,8 +3329,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -3356,8 +3354,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-08T02:15:51+00:00",
       "attendance_details": [
         {
@@ -3394,8 +3392,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-18T05:35:28+00:00",
       "attendance_details": [
         {
@@ -3432,8 +3430,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-10-26T04:57:11+00:00",
       "attendance_details": []
     },
@@ -3457,8 +3455,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-05T06:58:32+00:00",
       "attendance_details": []
     },
@@ -3482,8 +3480,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-13T06:55:04+00:00",
       "attendance_details": []
     },
@@ -3507,8 +3505,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-04T08:01:37+00:00",
       "attendance_details": [
         {
@@ -3545,8 +3543,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-12T07:22:11+00:00",
       "attendance_details": []
     },
@@ -3570,8 +3568,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -3608,8 +3606,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": [
         {
@@ -3646,8 +3644,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-04T08:01:37+00:00",
       "attendance_details": []
     },
@@ -3671,8 +3669,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-16T06:44:52+00:00",
       "attendance_details": []
     },
@@ -3696,8 +3694,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-10T03:18:35+00:00",
       "attendance_details": [
         {
@@ -3734,8 +3732,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-10T03:18:35+00:00",
       "attendance_details": [
         {
@@ -3772,8 +3770,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-13T06:55:04+00:00",
       "attendance_details": []
     },
@@ -3797,8 +3795,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-09T11:39:51+00:00",
       "attendance_details": [
         {
@@ -3835,8 +3833,8 @@
       "ticketmaster_status": "cancelled",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-20T07:28:23+00:00",
       "attendance_details": [
         {
@@ -3873,8 +3871,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-09-23T22:59:59+00:00",
       "attendance_details": []
     },
@@ -3898,8 +3896,8 @@
       "afl_match_id": 9144,
       "discovered": true,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-10-29T05:57:34+00:00",
       "attendance_details": []
     },
@@ -3923,8 +3921,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-10T23:03:28+00:00",
       "attendance_details": [
         {
@@ -3961,8 +3959,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-10-27T22:22:38+00:00",
       "attendance_details": []
     },
@@ -3986,8 +3984,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-06T19:30:08+00:00",
       "attendance_details": []
     },
@@ -4011,8 +4009,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-24T00:00:27+00:00",
       "attendance_details": []
     },
@@ -4036,8 +4034,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-08T02:15:51+00:00",
       "attendance_details": []
     },
@@ -4078,8 +4076,8 @@
         }
       },
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-16T08:41:15+00:00",
       "attendance_details": [],
       "attendance_checked": true
@@ -4104,8 +4102,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-08T02:15:51+00:00",
       "attendance_details": [
         {
@@ -4142,8 +4140,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-24T00:00:27+00:00",
       "attendance_details": []
     },
@@ -4167,8 +4165,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-10T23:03:28+00:00",
       "attendance_details": []
     },
@@ -4192,8 +4190,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-10-19T04:51:37+00:00",
       "attendance_details": []
     },
@@ -4234,8 +4232,8 @@
         }
       },
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-16T08:41:15+00:00",
       "attendance_details": [],
       "attendance_checked": true
@@ -4260,8 +4258,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-06T06:57:53+00:00",
       "attendance_details": []
     },
@@ -4285,8 +4283,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-10T23:03:28+00:00",
       "attendance_details": []
     },
@@ -4310,8 +4308,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-07T08:30:53+00:00",
       "attendance_details": [
         {
@@ -4348,8 +4346,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-04T06:38:51+00:00",
       "attendance_details": [
         {
@@ -4386,8 +4384,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-04T06:38:51+00:00",
       "attendance_details": [
         {
@@ -4424,8 +4422,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-14T14:27:29+00:00",
       "attendance_details": []
     },
@@ -4449,8 +4447,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-10T23:03:28+00:00",
       "attendance_details": []
     },
@@ -4474,8 +4472,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-13T06:55:04+00:00",
       "attendance_details": []
     },
@@ -4499,8 +4497,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-08T06:16:20+00:00",
       "attendance_details": [
         {
@@ -4537,8 +4535,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-13T06:55:04+00:00",
       "attendance_details": []
     },
@@ -4562,8 +4560,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-14T14:27:29+00:00",
       "attendance_details": []
     },
@@ -4587,8 +4585,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-29T20:40:17+00:00",
       "attendance_details": []
     },
@@ -4612,8 +4610,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-02T06:22:34+00:00",
       "attendance_details": [
         {
@@ -4667,8 +4665,8 @@
         }
       },
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-16T08:41:15+00:00",
       "attendance_details": [],
       "attendance_checked": true
@@ -4693,8 +4691,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-10-15T04:50:26+00:00",
       "attendance_details": [
         {
@@ -4731,8 +4729,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-22T00:46:28+00:00",
       "attendance_details": []
     },
@@ -4756,8 +4754,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-30T08:39:55+00:00",
       "attendance_details": [
         {
@@ -4794,8 +4792,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-12T20:04:20+00:00",
       "attendance_details": []
     },
@@ -4819,8 +4817,8 @@
       "ticketmaster_status": "onsale",
       "expected_attendance": null,
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-11-13T19:50:33+00:00",
       "attendance_details": []
     },
@@ -4846,31 +4844,13 @@
       "organiser_url": "https://itec.org.au/",
       "discovery_url": "https://leishman-associates.com.au/future/",
       "verification": "checked",
-      "last_seen_at": "2027-01-01T20:00:19+00:00",
-      "last_checked_at": "2027-01-01T20:00:19+00:00",
+      "last_seen_at": "2027-01-02T06:43:11+00:00",
+      "last_checked_at": "2027-01-02T06:43:11+00:00",
       "first_seen_at": "2026-12-16T08:41:15+00:00",
       "attendance_details": []
     }
   ],
   "changes": [
-    {
-      "at": "2026-12-18T22:09:06+00:00",
-      "event_id": "north-melbourne-aflw-2026:round-11",
-      "kind": "added",
-      "fields": {}
-    },
-    {
-      "at": "2026-12-18T22:09:06+00:00",
-      "event_id": "ihhc-2026:conference",
-      "kind": "added",
-      "fields": {}
-    },
-    {
-      "at": "2026-12-19T05:25:51+00:00",
-      "event_id": "north-melbourne-aflw-2026:round-11",
-      "kind": "added",
-      "fields": {}
-    },
     {
       "at": "2026-12-19T05:25:51+00:00",
       "event_id": "ihhc-2026:conference",
@@ -5457,6 +5437,24 @@
       "event_id": "ihhc-2026:conference",
       "kind": "added",
       "fields": {}
+    },
+    {
+      "at": "2027-01-02T06:43:11+00:00",
+      "event_id": "north-melbourne-aflw-2026:round-11",
+      "kind": "added",
+      "fields": {}
+    },
+    {
+      "at": "2027-01-02T06:43:11+00:00",
+      "event_id": "hith-2026:conference",
+      "kind": "added",
+      "fields": {}
+    },
+    {
+      "at": "2027-01-02T06:43:11+00:00",
+      "event_id": "ihhc-2026:conference",
+      "kind": "added",
+      "fields": {}
     }
   ],
   "attendance_sources": [
@@ -5467,8 +5465,8 @@
       "status": "ok",
       "issues": [],
       "event_count": 0,
-      "last_attempt_at": "2027-01-01T20:00:19+00:00",
-      "last_success_at": "2027-01-01T20:00:19+00:00"
+      "last_attempt_at": "2027-01-02T06:43:11+00:00",
+      "last_success_at": "2027-01-02T06:43:11+00:00"
     },
     {
       "id": "attendance-auto-leishman-conferences:064ed6ed69b46ddada13",
@@ -5477,8 +5475,8 @@
       "status": "ok",
       "issues": [],
       "event_count": 0,
-      "last_attempt_at": "2027-01-01T20:00:19+00:00",
-      "last_success_at": "2027-01-01T20:00:19+00:00"
+      "last_attempt_at": "2027-01-02T06:43:11+00:00",
+      "last_success_at": "2027-01-02T06:43:11+00:00"
     },
     {
       "id": "attendance-auto-leishman-conferences:cef0de6367c71fa368e5",
@@ -5487,8 +5485,8 @@
       "status": "ok",
       "issues": [],
       "event_count": 0,
-      "last_attempt_at": "2027-01-01T20:00:19+00:00",
-      "last_success_at": "2027-01-01T20:00:19+00:00"
+      "last_attempt_at": "2027-01-02T06:43:11+00:00",
+      "last_success_at": "2027-01-02T06:43:11+00:00"
     }
   ]
 }
